@@ -38,7 +38,7 @@ for (let g = 0; g < groupCount; g++) {
 	const video = document.createElement("video");
 	video.crossOrigin = "anonymous";
 	video.src =
-		"https://github.com/Ksugilb/practik-8/raw/refs/heads/main/f145e94cd25e6c3c91ab7dbe252c3a80%20(1).webm";
+		"https://raw.githubusercontent.com/Ksugilb/practik-8/raw/refs/heads/main/f145e94cd25e6c3c91ab7dbe252c3a80%20(1).webm";
 	video.loop = true;
 	video.muted = true;
 	video.playbackRate = 0.010 + Math.random() * 1.0;
