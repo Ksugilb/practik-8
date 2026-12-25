@@ -38,7 +38,7 @@ for (let g = 0; g < groupCount; g++) {
 	const video = document.createElement("video");
 	video.crossOrigin = "anonymous";
 	video.src =
-		"https://raw.githubusercontent.com/Ksugilb/practik-8/raw/refs/heads/main/f145e94cd25e6c3c91ab7dbe252c3a80%20(1).webm";
+		"https://raw.githack.com/Ksugilb/practik-8/main/f145e94cd25e6c3c91ab7dbe252c3a80%20(1).webm";
 	video.loop = true;
 	video.muted = true;
 	video.playbackRate = 0.010 + Math.random() * 1.0;
@@ -91,7 +91,7 @@ for (let g = 0; g < groupCount; g++) {
 
 const hdrLoader = new HDRLoader();
 const hdrTexture = hdrLoader.load(
-	"https://raw.githubusercontent.com/Ksugilb/practik-8/raw/refs/heads/main/small_empty_room_1_2k.hdr",
+	"https://raw.githack.com/Ksugilb/practik-8/raw/refs/heads/main/small_empty_room_1_2k.hdr",
 	() => {
 		hdrTexture.mapping = THREE.EquirectangularReflectionMapping;
 		hdrTexture.colorSpace = THREE.SRGBColorSpace;
