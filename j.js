@@ -1,4 +1,5 @@
-import * as THREE from "three";
+
+	import * as THREE from "three";
 import { OrbitControls } from "jsm/controls/OrbitControls.js";
 import { HDRLoader } from "jsm/loaders/HDRLoader.js";
 
@@ -34,11 +35,12 @@ const palette = [
 	new THREE.Color(0x00e5ff),
 	new THREE.Color(0xffffff),
 ];
+
 for (let g = 0; g < groupCount; g++) {
 	const video = document.createElement("video");
 	video.crossOrigin = "anonymous";
 	video.src =
-		"https://raw.githack.com/Ksugilb/practik-8/main/f145e94cd25e6c3c91ab7dbe252c3a80%20(1).webm";
+		"https://raw.githubusercontent.com/Ksugilb/practik-8/main/particles.mp4";
 	video.loop = true;
 	video.muted = true;
 	video.playbackRate = 0.010 + Math.random() * 1.0;
@@ -91,7 +93,7 @@ for (let g = 0; g < groupCount; g++) {
 
 const hdrLoader = new HDRLoader();
 const hdrTexture = hdrLoader.load(
-	"https://raw.githack.com/Ksugilb/practik-8/raw/refs/heads/main/small_empty_room_1_2k.hdr",
+	"https://raw.githubusercontent.com/Ksugilb/practik-8/raw/refs/heads/main/small_empty_room_1_2k.hdr",
 	() => {
 		hdrTexture.mapping = THREE.EquirectangularReflectionMapping;
 		hdrTexture.colorSpace = THREE.SRGBColorSpace;
