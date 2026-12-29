@@ -93,7 +93,7 @@ for (let g = 0; g < groupCount; g++) {
 
 const hdrLoader = new HDRLoader();
 const hdrTexture = hdrLoader.load(
-	"https://raw.githubusercontent.com/Ksugilb/practik-8/refs/heads/main/small_empty_room_1_2k.hdr",
+	"https://raw.githubusercontent.com/Ksugilb/practik-8/refs/heads/main/hotel_room_2k.hdr",
 	() => {
 		hdrTexture.mapping = THREE.EquirectangularReflectionMapping;
 		hdrTexture.colorSpace = THREE.SRGBColorSpace;
